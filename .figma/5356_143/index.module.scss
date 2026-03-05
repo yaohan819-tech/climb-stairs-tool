@@ -1,0 +1,644 @@
+* {
+  box-sizing: border-box;
+}
+
+.frame {
+  position: relative;
+  background: #ffffff;
+  width: 390px;
+  height: 884px;
+
+  .container {
+    flex-shrink: 0;
+    width: 16px;
+    height: 16px;
+  }
+
+  .container2 {
+    display: flex;
+    position: absolute;
+    top: 0;
+    right: 0;
+    left: 0;
+    align-items: center;
+    border-width: 0px 0px 1px;
+    border-style: solid;
+    border-color: #0df20d1a;
+    background: #ffffffcc;
+    padding: 16px;
+    width: 390px;
+    height: 73px;
+    backdrop-filter: blur(6px);
+
+    .button {
+      display: flex;
+      flex-shrink: 0;
+      align-items: center;
+      justify-content: center;
+      border-radius: 9999px;
+      width: 40px;
+      height: 40px;
+    }
+
+    .heading1 {
+      display: flex;
+      flex-direction: column;
+      flex-grow: 1;
+      align-items: center;
+      padding-right: 40px;
+
+      .text {
+        display: flex;
+        flex-shrink: 0;
+        align-items: center;
+        justify-content: center;
+        width: 174px;
+        height: 28px;
+        line-height: 28px;
+        letter-spacing: -0.5px;
+        color: #0f172a;
+        font-family: "Noto Sans SC", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+        font-size: 20px;
+        font-weight: 700;
+      }
+    }
+  }
+
+  .main {
+    display: flex;
+    position: absolute;
+    top: 73px;
+    right: 0;
+    left: 0;
+    flex-direction: column;
+    align-items: flex-start;
+    padding-bottom: 173px;
+    width: 390px;
+    height: 811px;
+    overflow: hidden;
+    row-gap: 8px;
+
+    .text12 {
+      display: flex;
+      flex-shrink: 0;
+      align-items: center;
+      width: 53px;
+      height: 17px;
+      line-height: 17px;
+      letter-spacing: 0;
+      color: #94a3b8;
+      font-family: "Noto Sans SC", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+      font-size: 11px;
+      font-weight: 500;
+    }
+
+    .container3 {
+      flex-shrink: 0;
+      width: 16px;
+      height: 18px;
+    }
+
+    .heading2 {
+      display: flex;
+      flex-direction: column;
+      flex-shrink: 0;
+      align-items: flex-start;
+      align-self: stretch;
+      background: #f5f8f5;
+      padding: 8px 16px;
+
+      .text10 {
+        flex-shrink: 0;
+        align-self: stretch;
+        line-height: 20px;
+        letter-spacing: 1.4px;
+        color: #64748b;
+        font-family: "Noto Sans SC", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+        font-size: 14px;
+        font-weight: 700;
+        text-transform: UPPERCASE;
+      }
+    }
+
+    .overlay {
+      display: flex;
+      flex-shrink: 0;
+      align-items: center;
+      justify-content: center;
+      border-radius: 12px;
+      background: #0df20d33;
+      width: 48px;
+      height: 48px;
+
+      .container6 {
+        flex-shrink: 0;
+        width: 20px;
+        height: 20px;
+      }
+    }
+
+    .container12 {
+      display: flex;
+      flex-shrink: 0;
+      align-items: flex-start;
+      align-self: stretch;
+      column-gap: 12px;
+
+      .container11 {
+        display: inline-flex;
+        flex-shrink: 0;
+        align-items: center;
+        align-self: stretch;
+        column-gap: 4px;
+
+        .text14 {
+          display: flex;
+          flex-shrink: 0;
+          align-items: center;
+          width: 36px;
+          height: 20px;
+          line-height: 20px;
+          letter-spacing: 0;
+          color: #64748b;
+          font-family: "Noto Sans SC", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+          font-size: 14px;
+        }
+      }
+    }
+
+    .background3 {
+      display: flex;
+      flex-shrink: 0;
+      align-items: center;
+      align-self: stretch;
+      column-gap: 16px;
+      background: #ffffff;
+      padding: 20px 16px;
+
+      .container13 {
+        display: flex;
+        flex-direction: column;
+        flex-grow: 1;
+        align-items: flex-start;
+        row-gap: 2px;
+      }
+    }
+
+    .nav {
+      display: flex;
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      flex-shrink: 0;
+      align-items: center;
+      column-gap: 62px;
+      border-width: 1px 0px 0px;
+      border-style: solid;
+      border-color: #f1f5f9;
+      background: #ffffff;
+      padding: 7px 55px 24px;
+      width: 390px;
+      height: 76px;
+
+      .text2 {
+        display: flex;
+        flex-shrink: 0;
+        align-items: center;
+        width: 20px;
+        height: 15px;
+        line-height: 15px;
+        letter-spacing: 0;
+        color: #94a3b8;
+        font-family: "Noto Sans SC", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+        font-size: 10px;
+        font-weight: 500;
+      }
+
+      .link {
+        display: inline-flex;
+        flex-direction: column;
+        flex-shrink: 0;
+        align-items: center;
+        row-gap: 4px;
+      }
+
+      .link2 {
+        display: inline-flex;
+        flex-direction: column;
+        flex-shrink: 0;
+        align-items: center;
+        row-gap: 3px;
+
+        .container4 {
+          display: inline-flex;
+          position: relative;
+          flex-direction: column;
+          flex-shrink: 0;
+          align-items: flex-start;
+          align-self: stretch;
+          padding-top: 1px;
+
+          .text3 {
+            display: flex;
+            flex-shrink: 0;
+            align-items: center;
+            width: 24px;
+            height: 24px;
+            line-height: 24px;
+            letter-spacing: 0;
+            color: #0df20d;
+            font-family: "Material Symbols Outlined", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+            font-size: 24px;
+            font-weight: 100;
+          }
+
+          .background {
+            position: absolute;
+            top: -4px;
+            right: -4px;
+            flex-shrink: 0;
+            border-radius: 9999px;
+            background: #0df20d;
+            width: 6px;
+            height: 6px;
+          }
+        }
+
+        .text4 {
+          display: flex;
+          flex-shrink: 0;
+          align-items: center;
+          width: 20px;
+          height: 15px;
+          line-height: 15px;
+          letter-spacing: 0;
+          color: #0df20d;
+          font-family: "Noto Sans SC", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+          font-size: 10px;
+          font-weight: 700;
+        }
+      }
+
+      .link3 {
+        display: inline-flex;
+        flex-direction: column;
+        flex-shrink: 0;
+        align-items: center;
+        row-gap: 4px;
+      }
+    }
+
+    .container5 {
+      display: flex;
+      flex-shrink: 0;
+      align-items: flex-start;
+      align-self: stretch;
+      justify-content: center;
+      column-gap: 12px;
+      z-index: 1;
+      padding: 16px;
+
+      .background2 {
+        flex-shrink: 0;
+        border-radius: 9999px;
+        background: #0df20d;
+        width: 32px;
+        height: 4px;
+      }
+
+      .text5 {
+        flex-shrink: 0;
+        align-self: stretch;
+        line-height: 15px;
+        letter-spacing: 0.5px;
+        color: #64748b;
+        font-family: "Noto Sans SC", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+        font-size: 10px;
+        font-weight: 700;
+        text-transform: UPPERCASE;
+      }
+
+      .overlayBorder {
+        display: flex;
+        flex-direction: column;
+        flex-shrink: 0;
+        align-items: flex-start;
+        align-self: stretch;
+        border: 1px solid #0df20d33;
+        border-radius: 12px;
+        background: #0df20d1a;
+        padding: 15px;
+        width: 111px;
+        row-gap: 4px;
+
+        .a1240 {
+          flex-shrink: 0;
+          align-self: stretch;
+          padding: 0px 0px 4px;
+          line-height: 32px;
+          letter-spacing: 0;
+          color: #0f172a;
+          font-family: "Noto Sans SC", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+          font-size: 24px;
+          font-weight: 700;
+        }
+      }
+
+      .overlayBorder2 {
+        display: flex;
+        flex-direction: column;
+        flex-shrink: 0;
+        align-items: flex-start;
+        align-self: stretch;
+        border: 1px solid #0df20d33;
+        border-radius: 12px;
+        background: #0df20d1a;
+        padding: 15px;
+        width: 111px;
+        row-gap: 4px;
+
+        .paragraph {
+          display: flex;
+          flex-shrink: 0;
+          align-items: flex-start;
+          align-self: stretch;
+          padding-right: 20px;
+          padding-bottom: 5px;
+          height: 36px;
+
+          .text6 {
+            display: flex;
+            align-items: center;
+            margin: -1px 0px 0px;
+            width: 42px;
+            height: 32px;
+            line-height: 32px;
+            letter-spacing: 0;
+            color: #0f172a;
+            font-family: "Noto Sans SC", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+            font-size: 24px;
+            font-weight: 700;
+          }
+
+          .text7 {
+            display: flex;
+            align-items: center;
+            margin: 10px 0px 0px 2px;
+            width: 13px;
+            height: 20px;
+            line-height: 20px;
+            letter-spacing: 0;
+            color: #0f172a;
+            font-family: "Noto Sans SC", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+            font-size: 14px;
+          }
+        }
+      }
+
+      .overlayBorder3 {
+        display: flex;
+        flex-direction: column;
+        flex-shrink: 0;
+        align-items: flex-start;
+        align-self: stretch;
+        border: 1px solid #0df20d33;
+        border-radius: 12px;
+        background: #0df20d1a;
+        padding: 15px;
+        width: 111px;
+        row-gap: 4px;
+
+        .paragraph2 {
+          display: flex;
+          flex-shrink: 0;
+          align-items: flex-start;
+          align-self: stretch;
+          padding-right: 31px;
+          padding-bottom: 5px;
+          height: 36px;
+
+          .text8 {
+            display: flex;
+            align-items: center;
+            margin: -1px 0px 0px;
+            width: 36px;
+            height: 32px;
+            line-height: 32px;
+            letter-spacing: 0;
+            color: #0f172a;
+            font-family: "Noto Sans SC", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+            font-size: 24px;
+            font-weight: 700;
+          }
+
+          .text9 {
+            display: flex;
+            align-items: center;
+            margin: 10px 0px 0px 2px;
+            width: 8px;
+            height: 20px;
+            line-height: 20px;
+            letter-spacing: 0;
+            color: #0f172a;
+            font-family: "Noto Sans SC", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+            font-size: 14px;
+          }
+        }
+      }
+    }
+
+    .section {
+      display: flex;
+      flex-direction: column;
+      flex-shrink: 0;
+      align-items: flex-start;
+      align-self: stretch;
+      z-index: 2;
+
+      .container17 {
+        display: flex;
+        flex-direction: column;
+        flex-shrink: 0;
+        align-items: flex-start;
+        align-self: stretch;
+
+        .container10 {
+          flex-shrink: 0;
+          width: 5px;
+          height: 12px;
+        }
+
+        .container7 {
+          display: flex;
+          flex-shrink: 0;
+          align-items: center;
+          align-self: stretch;
+          justify-content: space-between;
+
+          .text11 {
+            display: flex;
+            flex-shrink: 0;
+            align-items: center;
+            width: 43px;
+            height: 28px;
+            line-height: 28px;
+            letter-spacing: 0;
+            color: #0f172a;
+            font-family: "Noto Sans SC", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+            font-size: 18px;
+            font-weight: 700;
+          }
+        }
+
+        .container9 {
+          display: inline-flex;
+          flex-shrink: 0;
+          align-items: center;
+          align-self: stretch;
+          column-gap: 4px;
+
+          .container8 {
+            flex-shrink: 0;
+            width: 11px;
+            height: 13px;
+          }
+
+          .text13 {
+            display: flex;
+            flex-shrink: 0;
+            align-items: center;
+            width: 54px;
+            height: 20px;
+            line-height: 20px;
+            letter-spacing: 0;
+            color: #64748b;
+            font-family: "Noto Sans SC", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+            font-size: 14px;
+          }
+        }
+
+        .backgroundHorizontal {
+          display: flex;
+          flex-shrink: 0;
+          align-items: center;
+          align-self: stretch;
+          column-gap: 16px;
+          border-width: 1px 0px 0px;
+          border-style: solid;
+          border-color: #f1f5f9;
+          background: #ffffff;
+          padding: 19px 16px 20px;
+
+          .container16 {
+            display: flex;
+            flex-direction: column;
+            flex-grow: 1;
+            align-items: flex-start;
+            row-gap: 2px;
+
+            .container15 {
+              display: flex;
+              flex-shrink: 0;
+              align-items: flex-start;
+              align-self: stretch;
+              column-gap: 12px;
+
+              .container14 {
+                display: inline-flex;
+                flex-shrink: 0;
+                align-items: center;
+                align-self: stretch;
+                column-gap: 4px;
+
+                .text15 {
+                  display: flex;
+                  flex-shrink: 0;
+                  align-items: center;
+                  width: 29px;
+                  height: 20px;
+                  line-height: 20px;
+                  letter-spacing: 0;
+                  color: #64748b;
+                  font-family: "Noto Sans SC", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+                  font-size: 14px;
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+
+    .section2 {
+      display: flex;
+      flex-direction: column;
+      flex-shrink: 0;
+      align-items: flex-start;
+      align-self: stretch;
+      z-index: 3;
+      padding-top: 8px;
+
+      .background4 {
+        display: flex;
+        flex-shrink: 0;
+        align-items: center;
+        align-self: stretch;
+        column-gap: 16px;
+        background: #ffffff;
+        padding: 20px 16px;
+
+        .container19 {
+          display: flex;
+          flex-direction: column;
+          flex-grow: 1;
+          align-items: flex-start;
+          row-gap: 2px;
+
+          .container18 {
+            display: flex;
+            flex-shrink: 0;
+            align-items: center;
+            align-self: stretch;
+            justify-content: space-between;
+
+            .text16 {
+              display: flex;
+              flex-shrink: 0;
+              align-items: center;
+              width: 54px;
+              height: 28px;
+              line-height: 28px;
+              letter-spacing: 0;
+              color: #0f172a;
+              font-family: "Noto Sans SC", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+              font-size: 18px;
+              font-weight: 700;
+            }
+          }
+        }
+      }
+    }
+
+    .section3 {
+      display: flex;
+      flex-direction: column;
+      flex-shrink: 0;
+      align-items: flex-start;
+      align-self: stretch;
+      z-index: 4;
+      padding-top: 8px;
+    }
+  }
+
+  .overlayShadow {
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    box-shadow: 0px 20px 25px -5px #0000001a, 0px 8px 10px -6px #0000001a;
+    background: #ffffff01;
+    width: 390px;
+    height: 884px;
+  }
+}

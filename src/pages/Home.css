@@ -1,0 +1,355 @@
+.home {
+  padding-bottom: 60px;
+}
+
+/* 顶部导航栏 */
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px;
+  background-color: #ffffff;
+  border-bottom: 1px solid #0df20d1a;
+  height: 81px;
+}
+
+.menu-button,
+.user-button {
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.menu-button img,
+.user-button img {
+  width: 23px;
+  height: 15px;
+}
+
+.user-button img {
+  width: 16px;
+  height: 16px;
+}
+
+.header-title {
+  flex-grow: 1;
+  text-align: center;
+  font-size: 18px;
+  font-weight: 700;
+  color: #0f172a;
+  letter-spacing: -0.45px;
+}
+
+/* 今日活跃卡片 */
+.hero-card {
+  margin: 16px;
+  border-radius: 12px;
+  overflow: hidden;
+  background: linear-gradient(135deg, #16a34a 0%, #0df20d 100%);
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.hero-content {
+  padding: 24px;
+  color: #ffffff;
+}
+
+.hero-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 24px;
+}
+
+.hero-title {
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 4px;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+}
+
+.hero-subtitle {
+  font-size: 14px;
+  opacity: 0.9;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+}
+
+.hero-arrow {
+  width: 24px;
+  height: 24px;
+}
+
+.hero-stats {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.stat-item {
+  flex: 1;
+  text-align: center;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 8px;
+  padding: 16px 8px;
+  backdrop-filter: blur(10px);
+}
+
+.stat-icon {
+  width: 40px;
+  height: 40px;
+  margin: 0 auto 8px;
+  display: block;
+}
+
+.hero-content .stat-label {
+  font-size: 12px;
+  opacity: 0.9;
+  margin-bottom: 4px;
+  color: #ffffff !important;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+}
+
+.hero-content .stat-value {
+  font-size: 20px;
+  font-weight: 700;
+  color: #ffffff !important;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+}
+
+/* 今日目标 */
+.goal-section {
+  margin: 0 16px 16px;
+  padding: 16px;
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.goal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.goal-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: #0f172a;
+}
+
+.goal-progress {
+  font-size: 14px;
+  color: #0df20d;
+  font-weight: 600;
+}
+
+.goal-bar {
+  height: 8px;
+  background-color: #f1f5f9;
+  border-radius: 4px;
+  overflow: hidden;
+  margin-bottom: 8px;
+}
+
+.goal-progress-bar {
+  height: 100%;
+  background-color: #0df20d;
+  border-radius: 4px;
+}
+
+.goal-text {
+  font-size: 14px;
+  color: #64748b;
+  text-align: right;
+}
+
+/* 记录新活动 */
+.activity-section {
+  margin: 0 16px 16px;
+}
+
+.activity-card {
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+  padding: 16px;
+}
+
+.activity-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.activity-header img {
+  width: 24px;
+  height: 24px;
+}
+
+.activity-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: #0f172a;
+}
+
+.activity-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.form-row {
+  display: flex;
+  gap: 12px;
+}
+
+.form-group.half {
+  flex: 1;
+}
+
+.form-label {
+  font-size: 14px;
+  color: #64748b;
+  font-weight: 500;
+}
+
+.input-group {
+  display: flex;
+  align-items: center;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 12px;
+  background-color: #f8fafc;
+}
+
+.form-input {
+  flex: 1;
+  border: none;
+  background: transparent;
+  font-size: 14px;
+  color: #0f172a;
+  outline: none;
+}
+
+.input-unit {
+  font-size: 14px;
+  color: #94a3b8;
+  margin-left: 8px;
+}
+
+.quick-buttons {
+  display: flex;
+  gap: 8px;
+}
+
+.quick-button {
+  flex: 1;
+  padding: 8px 12px;
+  background-color: #f1f5f9;
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+  font-size: 14px;
+  color: #0f172a;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.quick-button:hover {
+  background-color: #e2e8f0;
+}
+
+.estimated-altitude {
+  padding: 12px;
+  background-color: #f0fdf4;
+  border: 1px solid #dcfce7;
+  border-radius: 8px;
+  font-size: 14px;
+  color: #16a34a;
+  font-weight: 500;
+  text-align: center;
+}
+
+.save-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 14px;
+  background-color: #0df20d;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+  box-shadow: 0 2px 4px rgba(13, 242, 13, 0.3);
+}
+
+.save-button:hover {
+  background-color: #0bef0b;
+  box-shadow: 0 4px 8px rgba(13, 242, 13, 0.4);
+}
+
+.save-button img {
+  width: 20px;
+  height: 20px;
+}
+
+/* 每日里程碑 */
+.milestone-section {
+  margin: 0 16px 24px;
+}
+
+.milestone-card {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px;
+  background-color: #f0fdf4;
+  border: 1px solid #dcfce7;
+  border-radius: 12px;
+}
+
+.milestone-icon {
+  width: 40px;
+  height: 40px;
+  background-color: #0df20d;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.milestone-icon img {
+  width: 20px;
+  height: 20px;
+}
+
+.milestone-content {
+  flex: 1;
+}
+
+.milestone-title {
+  font-size: 14px;
+  font-weight: 600;
+  color: #0f172a;
+  margin-bottom: 4px;
+}
+
+.milestone-text {
+  font-size: 12px;
+  color: #64748b;
+  line-height: 1.4;
+}

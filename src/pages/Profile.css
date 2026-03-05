@@ -1,0 +1,330 @@
+.profile {
+  padding-bottom: 60px;
+}
+
+/* 顶部导航栏 */
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px;
+  background-color: #ffffff;
+  border-bottom: 1px solid #0df20d1a;
+  height: 73px;
+  backdrop-filter: blur(6px);
+}
+
+.back-button {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 9999px;
+  cursor: pointer;
+}
+
+.back-button img {
+  width: 16px;
+  height: 16px;
+}
+
+.header-title {
+  flex-grow: 1;
+  text-align: center;
+  font-size: 20px;
+  font-weight: 700;
+  color: #0f172a;
+  letter-spacing: -0.5px;
+  padding-right: 40px;
+}
+
+.placeholder {
+  width: 40px;
+}
+
+/* 用户信息 */
+.user-profile {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 24px 16px;
+  background-color: #ffffff;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.user-avatar {
+  position: relative;
+  margin-bottom: 16px;
+}
+
+.avatar-circle {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  background-color: #0df20d;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.avatar-circle img {
+  width: 50px;
+  height: 50px;
+}
+
+.avatar-edit {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background-color: #ffffff;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.avatar-edit img {
+  width: 16px;
+  height: 16px;
+}
+
+.user-info {
+  text-align: center;
+}
+
+.user-name {
+  font-size: 20px;
+  font-weight: 700;
+  color: #0f172a;
+  margin-bottom: 4px;
+}
+
+.user-desc {
+  font-size: 14px;
+  color: #64748b;
+}
+
+/* 通用 section 样式 */
+.section {
+  margin: 16px 0;
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+  overflow: hidden;
+}
+
+.section-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 16px;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.section-header img {
+  width: 20px;
+  height: 20px;
+}
+
+.section-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: #0f172a;
+}
+
+.section-content {
+  padding: 16px;
+}
+
+/* 个人指标 */
+.input-group {
+  margin-bottom: 16px;
+}
+
+.input-group:last-child {
+  margin-bottom: 0;
+}
+
+.input-label {
+  font-size: 14px;
+  color: #64748b;
+  font-weight: 500;
+  margin-bottom: 8px;
+  display: block;
+}
+
+.input-field {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 12px;
+  background-color: #f8fafc;
+}
+
+.input {
+  flex: 1;
+  border: none;
+  background: transparent;
+  font-size: 14px;
+  color: #0f172a;
+  outline: none;
+}
+
+.input-unit {
+  font-size: 14px;
+  color: #94a3b8;
+}
+
+/* 体重历史记录 */
+.no-data {
+  font-size: 14px;
+  color: #94a3b8;
+  text-align: center;
+  padding: 24px 0;
+}
+
+.weight-history-list {
+  margin-bottom: 16px;
+}
+
+.weight-history-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 0;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.weight-history-item:last-child {
+  border-bottom: none;
+}
+
+.weight-date {
+  font-size: 14px;
+  color: #64748b;
+}
+
+.weight-value {
+  font-size: 14px;
+  font-weight: 500;
+  color: #0f172a;
+}
+
+.add-weight-button {
+  width: 100%;
+  padding: 12px;
+  background-color: #f0fdf4;
+  color: #16a34a;
+  border: 1px solid #dcfce7;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.add-weight-button:hover {
+  background-color: #dcfce7;
+}
+
+/* 数据管理 */
+.section-description {
+  font-size: 14px;
+  color: #64748b;
+  line-height: 1.4;
+  margin-bottom: 16px;
+}
+
+.reset-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  padding: 12px;
+  background-color: #fee2e2;
+  color: #dc2626;
+  border: 1px solid #fecaca;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.reset-button:hover {
+  background-color: #fecaca;
+}
+
+.reset-button img {
+  width: 16px;
+  height: 16px;
+}
+
+/* 关于 / 反馈 */
+.menu-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 0;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.menu-item:last-child {
+  border-bottom: none;
+}
+
+.menu-left {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.menu-left img {
+  width: 20px;
+  height: 20px;
+}
+
+.menu-left span {
+  font-size: 14px;
+  color: #0f172a;
+}
+
+.menu-item img:last-child {
+  width: 16px;
+  height: 16px;
+  color: #94a3b8;
+}
+
+.version {
+  font-size: 14px;
+  color: #94a3b8;
+}
+
+/* 退出登录 */
+.logout-section {
+  padding: 16px;
+}
+
+.logout-button {
+  width: 100%;
+  padding: 14px;
+  background-color: #ffffff;
+  color: #dc2626;
+  border: 1px solid #fecaca;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.logout-button:hover {
+  background-color: #fee2e2;
+}

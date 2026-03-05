@@ -1,0 +1,187 @@
+.history {
+  padding-bottom: 60px;
+}
+
+/* 顶部导航栏 */
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px;
+  background-color: #ffffff;
+  border-bottom: 1px solid #0df20d1a;
+  height: 73px;
+  backdrop-filter: blur(6px);
+}
+
+.back-button {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 9999px;
+  cursor: pointer;
+}
+
+.back-button img {
+  width: 16px;
+  height: 16px;
+}
+
+.header-title {
+  flex-grow: 1;
+  text-align: center;
+  font-size: 20px;
+  font-weight: 700;
+  color: #0f172a;
+  letter-spacing: -0.5px;
+  padding-right: 40px;
+}
+
+.placeholder {
+  width: 40px;
+}
+
+/* 总统计数据 */
+.total-stats {
+  display: flex;
+  justify-content: space-between;
+  padding: 16px;
+  gap: 12px;
+  background-color: #ffffff;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.stat-card {
+  flex: 1;
+  background-color: #0df20d1a;
+  border: 1px solid #0df20d33;
+  border-radius: 12px;
+  padding: 15px 8px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.stat-label {
+  font-size: 10px;
+  font-weight: 700;
+  color: #64748b;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.stat-value {
+  font-size: 20px;
+  font-weight: 700;
+  color: #0f172a;
+  line-height: 24px;
+}
+
+/* 历史记录列表 */
+.history-list {
+  padding: 16px;
+}
+
+.day-section {
+  margin-bottom: 24px;
+}
+
+.day-header {
+  margin-bottom: 8px;
+  padding: 8px 16px;
+  background-color: #f5f8f5;
+  border-radius: 8px;
+}
+
+.day-date {
+  font-size: 14px;
+  font-weight: 700;
+  color: #64748b;
+  text-transform: uppercase;
+  letter-spacing: 1.4px;
+}
+
+.record-card {
+  display: flex;
+  align-items: center;
+  background-color: #ffffff;
+  border-radius: 12px;
+  padding: 20px 16px;
+  margin-bottom: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.record-icon {
+  margin-right: 16px;
+}
+
+.icon-circle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  background-color: #0df20d33;
+}
+
+.icon-circle img {
+  width: 20px;
+  height: 20px;
+}
+
+.record-content {
+  flex: 1;
+}
+
+.record-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.record-floors {
+  font-size: 18px;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.record-time {
+  font-size: 11px;
+  color: #94a3b8;
+  font-weight: 500;
+}
+
+.record-stats {
+  display: flex;
+  gap: 16px;
+}
+
+.stat-item {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.stat-item img {
+  width: 11px;
+  height: 13px;
+}
+
+.stat-item span {
+  font-size: 14px;
+  color: #64748b;
+}
+
+.record-arrow {
+  margin-left: 12px;
+}
+
+.record-arrow img {
+  width: 16px;
+  height: 18px;
+}
